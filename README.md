@@ -1,25 +1,33 @@
 # Tanishq Singhal
 
-I build full-stack web apps and focus on the backend. Two problems I’ve been working on are tracking outages without sending repeated alerts and keeping a shared code editor in sync.
+I build full-stack web apps with React, Node.js, Express and MongoDB. I’m especially interested in what happens on the server when a service goes down or two people edit the same file.
 
-I’m a Computer Science student at JECRC University (Kalvium, 2028), open to **software engineering and backend internships**.
+**Open to software engineering internships and freelance web projects.** [Get in touch on LinkedIn](https://www.linkedin.com/in/tanishqsinghal223/)
 
-## Selected projects
+## Engineering projects
 
 ### [Sentinel](https://github.com/tanixxq/SENTINEL) · [Open app](https://sentinel-henna-sigma.vercel.app/)
 
-An uptime monitor that checks services every minute. It records each check separately so a single outage can span multiple failed checks. When the service recovers, Sentinel calculates the downtime and sends a recovery email.
+An uptime monitor that checks services every minute. Three failed checks in a row should produce one outage alert. Sentinel stores each check separately and tracks the incident until the service recovers.
 
-[Follow a check through the backend](https://github.com/tanixxq/SENTINEL/blob/main/Backend/src/Services/MonitorService.js)
+[See how the backend handles an outage](https://github.com/tanixxq/SENTINEL/blob/main/Backend/src/Services/MonitorService.js)
 
 ### [PairCode](https://github.com/tanixxq/PAIRR-CODE) · [Open app](https://pairr-code.vercel.app/)
 
-A shared code editor for pair programming. Participants can join a room, see edits and language changes in real time, and run code with custom input through Judge0.
+A shared code editor for pair programming. Open a room in two browsers to see edits and language changes sync over Socket.IO. Run a program with custom input through Judge0.
 
-[Explore the Socket.IO room logic](https://github.com/tanixxq/PAIRR-CODE/blob/main/Backend/Server.js)
+[Explore room events](https://github.com/tanixxq/PAIRR-CODE/blob/main/Backend/Server.js) · [Follow a code submission](https://github.com/tanixxq/PAIRR-CODE/blob/main/Backend/src/Services/executeServices.js)
 
-## What I’m learning
+## Website prototypes
 
-I use JavaScript, React, Node.js, Express and MongoDB for web projects. I’m currently learning Java and practicing data structures and algorithms.
+I can adapt these designs to your brand, content and customer journey.
 
-[LinkedIn](https://www.linkedin.com/in/tanishqsinghal223/) · [LeetCode](https://leetcode.com/u/QabPzH9bTP/)
+| Live preview | What to explore |
+| --- | --- |
+| [Aura](https://aura-33-9fn8.vercel.app/) | Fashion storefront with collections, favourites and a shopping bag |
+| [Aether](https://aether-tan-eight.vercel.app/) | Real estate showcase with residence browsing and enquiries |
+| [Noctra](https://noctra342.vercel.app/) | Restaurant website with a menu and table reservation interface |
+
+## Background
+
+I’m studying Computer Science at JECRC University (Kalvium, class of 2028) and practicing [data structures and algorithms in Java](https://leetcode.com/u/QabPzH9bTP/).
